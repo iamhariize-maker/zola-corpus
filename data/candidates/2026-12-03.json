@@ -1,0 +1,1247 @@
+{
+  "schema": "zola-candidates/1",
+  "generated_at": "2026-12-03T00:57:15.228Z",
+  "sources": [
+    {
+      "source": "pib",
+      "status": "ok",
+      "count": 20,
+      "reason": ""
+    },
+    {
+      "source": "sci-judgments",
+      "status": "ok",
+      "count": 25,
+      "reason": ""
+    },
+    {
+      "source": "prs-billtrack",
+      "status": "ok",
+      "count": 32,
+      "reason": ""
+    }
+  ],
+  "items": [
+    {
+      "id": "pib:ce2edd81f04f",
+      "source": "pib",
+      "tier": 1,
+      "title": "Prime Minister Shri Narendra Modi addresses Rajya Sabha during the Special sitting of Parliament",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345001",
+      "published": null,
+      "first_seen": "2026-12-03T00:57:15.228Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "https://pib.gov.in/Content/102_2_Copyright-Policy.aspx (reproduction allowed with acknowledgement; third-party material excluded)",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "pib:39f4a2d935fd",
+      "source": "pib",
+      "tier": 1,
+      "title": "English rendering of PM's remarks in the Rajya Sabha",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344974",
+      "published": null,
+      "first_seen": "2026-12-03T00:57:15.228Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "https://pib.gov.in/Content/102_2_Copyright-Policy.aspx (reproduction allowed with acknowledgement; third-party material excluded)",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "pib:26662528e783",
+      "source": "pib",
+      "tier": 1,
+      "title": "AI-Powered ‘Samajik Sahayak’ to Bridge Language Barriers and Simplify Access to Social Welfare Schemes for Citizens",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344945",
+      "published": null,
+      "first_seen": "2026-12-03T00:57:15.228Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "https://pib.gov.in/Content/102_2_Copyright-Policy.aspx (reproduction allowed with acknowledgement; third-party material excluded)",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "pib:0a89dc6838b8",
+      "source": "pib",
+      "tier": 1,
+      "title": "Ministry of Finance organises one-day workshop on simplification and digitalisation of the KYC processes",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344941",
+      "published": null,
+      "first_seen": "2026-12-03T00:57:15.228Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "https://pib.gov.in/Content/102_2_Copyright-Policy.aspx (reproduction allowed with acknowledgement; third-party material excluded)",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "pib:c3820fb49207",
+      "source": "pib",
+      "tier": 1,
+      "title": "Ministry of Panchayati Raj to launch Panchayat Advancement Index (PAI) 3.0 on 4th December in New Delhi",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344928",
+      "published": null,
+      "first_seen": "2026-12-03T00:57:15.228Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "https://pib.gov.in/Content/102_2_Copyright-Policy.aspx (reproduction allowed with acknowledgement; third-party material excluded)",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [
+        "indices-reports"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "pib:cd8c3c21d5b9",
+      "source": "pib",
+      "tier": 1,
+      "title": "MyGov Brings Young Space Enthusiasts Closer to India's Space Journey Through ISRO Visit",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344917",
+      "published": null,
+      "first_seen": "2026-12-03T00:57:15.228Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "https://pib.gov.in/Content/102_2_Copyright-Policy.aspx (reproduction allowed with acknowledgement; third-party material excluded)",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [
+        "science-space"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "pib:9d5e32bd0812",
+      "source": "pib",
+      "tier": 1,
+      "title": "Empowering Young Aspirations Through Educational Assistance under PM-YASASVI",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344907",
+      "published": null,
+      "first_seen": "2026-12-03T00:57:15.228Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "https://pib.gov.in/Content/102_2_Copyright-Policy.aspx (reproduction allowed with acknowledgement; third-party material excluded)",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [
+        "polity-governance"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "pib:b5b5f50c9c37",
+      "source": "pib",
+      "tier": 1,
+      "title": "Day 5 of Kashi Tamil Sangamam 5.0 - Third batch of delegates comprising media persons visits cultural landmarks in Varanasi",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344906",
+      "published": null,
+      "first_seen": "2026-12-03T00:57:15.228Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "https://pib.gov.in/Content/102_2_Copyright-Policy.aspx (reproduction allowed with acknowledgement; third-party material excluded)",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "pib:a1313ec5e1fd",
+      "source": "pib",
+      "tier": 1,
+      "title": "6th National Apex Committee Meeting under the Urban Challenge Fund held today",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344905",
+      "published": null,
+      "first_seen": "2026-12-03T00:57:15.228Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "https://pib.gov.in/Content/102_2_Copyright-Policy.aspx (reproduction allowed with acknowledgement; third-party material excluded)",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "pib:8a7120a0270f",
+      "source": "pib",
+      "tier": 1,
+      "title": "Day 5 of Kashi Tamil Sangaman 5.0 - Around 300 students participate in creative activities at Namo Ghat",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344903",
+      "published": null,
+      "first_seen": "2026-12-03T00:57:15.228Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "https://pib.gov.in/Content/102_2_Copyright-Policy.aspx (reproduction allowed with acknowledgement; third-party material excluded)",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "pib:4eb4e73ff2ae",
+      "source": "pib",
+      "tier": 1,
+      "title": "Empowering Women Entrepreneurship Through Financial Assistance under VISVAS",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344894",
+      "published": null,
+      "first_seen": "2026-12-03T00:57:15.228Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "https://pib.gov.in/Content/102_2_Copyright-Policy.aspx (reproduction allowed with acknowledgement; third-party material excluded)",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "pib:9960203e0412",
+      "source": "pib",
+      "tier": 1,
+      "title": "Inauguration of the Toda Embroidery Cluster:",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344890",
+      "published": null,
+      "first_seen": "2026-12-03T00:57:15.228Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "https://pib.gov.in/Content/102_2_Copyright-Policy.aspx (reproduction allowed with acknowledgement; third-party material excluded)",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "pib:9948c14cfbcd",
+      "source": "pib",
+      "tier": 1,
+      "title": "Ministry of MSME Bags Gold Medal at 45th IITF 2026",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344876",
+      "published": null,
+      "first_seen": "2026-12-03T00:57:15.228Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "https://pib.gov.in/Content/102_2_Copyright-Policy.aspx (reproduction allowed with acknowledgement; third-party material excluded)",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [
+        "economy-macro"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "pib:c4c132284288",
+      "source": "pib",
+      "tier": 1,
+      "title": "Ministry of Education organises first National Inclusive Theatre Festival to celebrate talent, creativity and inclusive education",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344863",
+      "published": null,
+      "first_seen": "2026-12-03T00:57:15.228Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "https://pib.gov.in/Content/102_2_Copyright-Policy.aspx (reproduction allowed with acknowledgement; third-party material excluded)",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [
+        "art-culture-heritage"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "pib:7109d27fdf6e",
+      "source": "pib",
+      "tier": 1,
+      "title": "Ministry of Steel Organises Workshop on Corporate Social Responsibility to Strengthen Community Development",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344857",
+      "published": null,
+      "first_seen": "2026-12-03T00:57:15.228Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "https://pib.gov.in/Content/102_2_Copyright-Policy.aspx (reproduction allowed with acknowledgement; third-party material excluded)",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "pib:ca41c094f89e",
+      "source": "pib",
+      "tier": 1,
+      "title": "Panchayat Advancement Index (PAI)",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344854",
+      "published": null,
+      "first_seen": "2026-12-03T00:57:15.228Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "https://pib.gov.in/Content/102_2_Copyright-Policy.aspx (reproduction allowed with acknowledgement; third-party material excluded)",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [
+        "indices-reports"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "pib:f969eed5ac09",
+      "source": "pib",
+      "tier": 1,
+      "title": "ENGINEERING SERVICES EXAMINATION, 2025",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344849",
+      "published": null,
+      "first_seen": "2026-12-03T00:57:15.228Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "https://pib.gov.in/Content/102_2_Copyright-Policy.aspx (reproduction allowed with acknowledgement; third-party material excluded)",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "pib:04f0669fd77f",
+      "source": "pib",
+      "tier": 1,
+      "title": "Dr Jagannath Nayak takes over as Chairman, DRDO",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344846",
+      "published": null,
+      "first_seen": "2026-12-03T00:57:15.228Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "https://pib.gov.in/Content/102_2_Copyright-Policy.aspx (reproduction allowed with acknowledgement; third-party material excluded)",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "pib:4e31d80d8949",
+      "source": "pib",
+      "tier": 1,
+      "title": "NITI Aayog Releases Compendium of Essays titled “Fighting Hunger and Malnutrition: The India Story”",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344823",
+      "published": null,
+      "first_seen": "2026-12-03T00:57:15.228Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "https://pib.gov.in/Content/102_2_Copyright-Policy.aspx (reproduction allowed with acknowledgement; third-party material excluded)",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "pib:b0795536bbb3",
+      "source": "pib",
+      "tier": 1,
+      "title": "India Enters the High Human Development Category",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344817",
+      "published": null,
+      "first_seen": "2026-12-03T00:57:15.228Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "https://pib.gov.in/Content/102_2_Copyright-Policy.aspx (reproduction allowed with acknowledgement; third-party material excluded)",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "sci-judgments:af149bcf8ad7",
+      "source": "sci-judgments",
+      "tier": 1,
+      "title": "M/S INDIAN OIL CORPORATION LIMITED VS. THE STATE OF KARNATAKA (C.A. No. 11435-11436/2011)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=66232011&type=j&order_date=2026-12-02&from=latest_judgements_order",
+      "published": "2026-12-02T00:00:00+05:30",
+      "first_seen": "2026-12-03T00:57:15.228Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "Court judgments are public records. Cite the Supreme Court and the diary number. robots.txt disallows only /wp-admin/.",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "sci-judgments:115a28cd21ac",
+      "source": "sci-judgments",
+      "tier": 1,
+      "title": "SHIVMURAT SAKET VS. STATE OF MADHYA PRADESH (Crl.A. No. 5765/2026)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=254302025&type=j&order_date=2026-12-02&from=latest_judgements_order",
+      "published": "2026-12-02T00:00:00+05:30",
+      "first_seen": "2026-12-03T00:57:15.228Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "Court judgments are public records. Cite the Supreme Court and the diary number. robots.txt disallows only /wp-admin/.",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "sci-judgments:ed0040375485",
+      "source": "sci-judgments",
+      "tier": 1,
+      "title": "DILIP KUMAR VS. STATE OF BIHAR (Crl.A. No. 5735/2026)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=297442025&type=j&order_date=2026-12-01&from=latest_judgements_order",
+      "published": "2026-12-01T00:00:00+05:30",
+      "first_seen": "2026-12-03T00:57:15.228Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "Court judgments are public records. Cite the Supreme Court and the diary number. robots.txt disallows only /wp-admin/.",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "sci-judgments:42d2243d4f10",
+      "source": "sci-judgments",
+      "tier": 1,
+      "title": "V. P. MUHAMMED AYOOB VS. M/S BHARAT PETROLEUM CORPORATION LIMITED (C.A. No. 15117-15120/2026)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=607032024&type=j&order_date=2026-12-01&from=latest_judgements_order",
+      "published": "2026-12-01T00:00:00+05:30",
+      "first_seen": "2026-12-01T19:48:46.640Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "Court judgments are public records. Cite the Supreme Court and the diary number. robots.txt disallows only /wp-admin/.",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "sci-judgments:cfcbd86d7956",
+      "source": "sci-judgments",
+      "tier": 1,
+      "title": "THE STATE OF TRIPURA VS. SAJAL DEB (C.A. No. 9189-9199/2026)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=450512024&type=j&order_date=2026-12-01&from=latest_judgements_order",
+      "published": "2026-12-01T00:00:00+05:30",
+      "first_seen": "2026-12-01T19:48:46.640Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "Court judgments are public records. Cite the Supreme Court and the diary number. robots.txt disallows only /wp-admin/.",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "sci-judgments:8f67d40f1738",
+      "source": "sci-judgments",
+      "tier": 1,
+      "title": "PRAKASH SINGH VS. UNION OF INDIA (W.P.(C) No. 310/1996)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=799721996&type=j&order_date=2026-12-01&from=latest_judgements_order",
+      "published": "2026-12-01T00:00:00+05:30",
+      "first_seen": "2026-12-01T19:48:46.640Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "Court judgments are public records. Cite the Supreme Court and the diary number. robots.txt disallows only /wp-admin/.",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "prs-billtrack:2cdb010c5ee1",
+      "source": "prs-billtrack",
+      "tier": 2,
+      "title": "The Delimitation (Second) Bill, 2026",
+      "url": "https://prsindia.org/billtrack/the-delimitation-second-bill-2026",
+      "published": null,
+      "first_seen": "2026-11-30T12:08:16.428Z",
+      "reuse": "link-only",
+      "rights": null,
+      "topics": [
+        "polity-governance"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "prs-billtrack:7b81dd43ea16",
+      "source": "prs-billtrack",
+      "tier": 2,
+      "title": "The Union Territories Laws (Amendment) Second Bill, 2026",
+      "url": "https://prsindia.org/billtrack/the-union-territories-laws-amendment-second-bill-2026",
+      "published": null,
+      "first_seen": "2026-11-30T12:08:16.428Z",
+      "reuse": "link-only",
+      "rights": null,
+      "topics": [
+        "polity-governance"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "prs-billtrack:527f6c3c270a",
+      "source": "prs-billtrack",
+      "tier": 2,
+      "title": "The Constitution (132nd Amendment) Bill, 2026 [Delimitation Bills of November 2026]",
+      "url": "https://prsindia.org/billtrack/the-constitution-132nd-amendment-bill-2026",
+      "published": null,
+      "first_seen": "2026-11-30T12:08:16.428Z",
+      "reuse": "link-only",
+      "rights": null,
+      "topics": [
+        "polity-constitution",
+        "polity-governance"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "sci-judgments:9ea876b6a2c5",
+      "source": "sci-judgments",
+      "tier": 1,
+      "title": "SHRIMANT VIKRAMSINGH/LAKSHMANSINGH RAJE JADHAV RAO VS. GULAB DIDALISHA FAKIR (C.A. No. 14985/2026)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=286562026&type=j&order_date=2026-11-30&from=latest_judgements_order",
+      "published": "2026-11-30T00:00:00+05:30",
+      "first_seen": "2026-12-01T19:48:46.640Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "Court judgments are public records. Cite the Supreme Court and the diary number. robots.txt disallows only /wp-admin/.",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "sci-judgments:67bda27f3f92",
+      "source": "sci-judgments",
+      "tier": 1,
+      "title": "CGST AND CENTRAL EXCISE VS. M/S INDORE TREASURE MARKET CITY PVT LTD (C.A. No. 14942/2026)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=556622024&type=j&order_date=2026-11-28&from=latest_judgements_order",
+      "published": "2026-11-28T00:00:00+05:30",
+      "first_seen": "2026-11-29T10:53:09.078Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "Court judgments are public records. Cite the Supreme Court and the diary number. robots.txt disallows only /wp-admin/.",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "sci-judgments:f5bb76c8204f",
+      "source": "sci-judgments",
+      "tier": 1,
+      "title": "THE EXECUTIVE ENGINEER AND ADMINISTRATIVE OFFICER VS. KOTTAISAMY (C.A. No. 2521-2523/2026)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=383192019&type=j&order_date=2026-11-28&from=latest_judgements_order",
+      "published": "2026-11-28T00:00:00+05:30",
+      "first_seen": "2026-11-29T10:53:09.078Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "Court judgments are public records. Cite the Supreme Court and the diary number. robots.txt disallows only /wp-admin/.",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "sci-judgments:ffb32bcbaf80",
+      "source": "sci-judgments",
+      "tier": 1,
+      "title": "SHEOPUJAN SINGH @ S.P. SINGH VS. UNION OF INDIA (W.P.(C) No. 405/2025)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=485772024&type=j&order_date=2026-11-28&from=latest_judgements_order",
+      "published": "2026-11-28T00:00:00+05:30",
+      "first_seen": "2026-11-29T10:53:09.078Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "Court judgments are public records. Cite the Supreme Court and the diary number. robots.txt disallows only /wp-admin/.",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "sci-judgments:6539f5acb9d9",
+      "source": "sci-judgments",
+      "tier": 1,
+      "title": "DELHI DEVELOPMENT AUTHORITY VS. KRISHAN KANT SHARMA (SLP(C) No. 22237/2026)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=350182026&type=j&order_date=2026-11-27&from=latest_judgements_order",
+      "published": "2026-11-27T00:00:00+05:30",
+      "first_seen": "2026-12-01T19:48:46.640Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "Court judgments are public records. Cite the Supreme Court and the diary number. robots.txt disallows only /wp-admin/.",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "sci-judgments:32f1bd27473c",
+      "source": "sci-judgments",
+      "tier": 1,
+      "title": "DARSHAN SINGH HANDA VS. STATE OF PUNJAB (Crl.A. No. 5636/2026)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=589002024&type=j&order_date=2026-11-27&from=latest_judgements_order",
+      "published": "2026-11-27T00:00:00+05:30",
+      "first_seen": "2026-11-30T12:08:16.428Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "Court judgments are public records. Cite the Supreme Court and the diary number. robots.txt disallows only /wp-admin/.",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "sci-judgments:9a64af9c00aa",
+      "source": "sci-judgments",
+      "tier": 1,
+      "title": "TRANSMISSION CORPORATION OF ANDHRA PRADESH LIMITED REPRESENTED BY ITS DIRECTOR, VS. JALADI SITA RAMA KOTESWARA RAO (C.A. No. 8998-9000/2026)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=170842019&type=j&order_date=2026-11-27&from=latest_judgements_order",
+      "published": "2026-11-27T00:00:00+05:30",
+      "first_seen": "2026-11-29T10:53:09.078Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "Court judgments are public records. Cite the Supreme Court and the diary number. robots.txt disallows only /wp-admin/.",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "sci-judgments:d4155763d850",
+      "source": "sci-judgments",
+      "tier": 1,
+      "title": "ASST. GENERAL MANAGER VS. S. LOGANATHAN (C.A. No. 14920/2026)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=669582025&type=j&order_date=2026-11-27&from=latest_judgements_order",
+      "published": "2026-11-27T00:00:00+05:30",
+      "first_seen": "2026-11-28T10:46:35.483Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "Court judgments are public records. Cite the Supreme Court and the diary number. robots.txt disallows only /wp-admin/.",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "sci-judgments:24c4cf343971",
+      "source": "sci-judgments",
+      "tier": 1,
+      "title": "THE STATE OF UTTAR PRADESH VS. NOIDA POWER COMPANY LIMITED (C.A. No. 410/2023)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=397372022&type=j&order_date=2026-11-27&from=latest_judgements_order",
+      "published": "2026-11-27T00:00:00+05:30",
+      "first_seen": "2026-11-28T10:46:35.483Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "Court judgments are public records. Cite the Supreme Court and the diary number. robots.txt disallows only /wp-admin/.",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "sci-judgments:91f667a8cd5b",
+      "source": "sci-judgments",
+      "tier": 1,
+      "title": "STATE OF PUNJAB VS. NEERAJ RANA @ SONU (Crl.A. No. 1735-1737/2017)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=252262017&type=j&order_date=2026-11-27&from=latest_judgements_order",
+      "published": "2026-11-27T00:00:00+05:30",
+      "first_seen": "2026-11-28T10:46:35.483Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "Court judgments are public records. Cite the Supreme Court and the diary number. robots.txt disallows only /wp-admin/.",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "sci-judgments:2cefe19c7306",
+      "source": "sci-judgments",
+      "tier": 1,
+      "title": "SUCHETA DALAL VS. UNION OF INDIA (W.P.(C) No. 185/2022)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=69542022&type=j&order_date=2026-11-27&from=latest_judgements_order",
+      "published": "2026-11-27T00:00:00+05:30",
+      "first_seen": "2026-11-28T10:46:35.483Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "Court judgments are public records. Cite the Supreme Court and the diary number. robots.txt disallows only /wp-admin/.",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "sci-judgments:a09599a92331",
+      "source": "sci-judgments",
+      "tier": 1,
+      "title": "ASHOK RAM VS. STATE OF UTTRAKHAND (Crl.A. No. 5729/2026)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=21782026&type=j&order_date=2026-11-26&from=latest_judgements_order",
+      "published": "2026-11-26T00:00:00+05:30",
+      "first_seen": "2026-12-01T19:48:46.640Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "Court judgments are public records. Cite the Supreme Court and the diary number. robots.txt disallows only /wp-admin/.",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "sci-judgments:5f47c1d195bc",
+      "source": "sci-judgments",
+      "tier": 1,
+      "title": "TELUGU UMADEVI KRISHNAIAH VS. THE STATE OF BIHAR (W.P.(Crl.) No. 204/2023)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=182612023&type=j&order_date=2026-11-26&from=latest_judgements_order",
+      "published": "2026-11-26T00:00:00+05:30",
+      "first_seen": "2026-11-27T11:17:42.919Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "Court judgments are public records. Cite the Supreme Court and the diary number. robots.txt disallows only /wp-admin/.",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "sci-judgments:0ae99674b46d",
+      "source": "sci-judgments",
+      "tier": 1,
+      "title": "P. KATHIRVEL VS. STATE (Crl.A. No. 1192/2021)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=239322018&type=j&order_date=2026-11-26&from=latest_judgements_order",
+      "published": "2026-11-26T00:00:00+05:30",
+      "first_seen": "2026-11-27T11:17:42.919Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "Court judgments are public records. Cite the Supreme Court and the diary number. robots.txt disallows only /wp-admin/.",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "sci-judgments:928c8bfebea5",
+      "source": "sci-judgments",
+      "tier": 1,
+      "title": "STATE BANK OF INDIA VS. STATE OF MAHARASHTRA (SLP(Crl) No. 6710/2026)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=166842026&type=j&order_date=2026-11-26&from=latest_judgements_order",
+      "published": "2026-11-26T00:00:00+05:30",
+      "first_seen": "2026-11-27T11:17:42.919Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "Court judgments are public records. Cite the Supreme Court and the diary number. robots.txt disallows only /wp-admin/.",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "sci-judgments:bea7750874c6",
+      "source": "sci-judgments",
+      "tier": 1,
+      "title": "M/S. FENKIN INFOTECH LLP VS. ANIRUDDH NIKHIL MAKHECHA (C.A. No. 14734/2026)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=178002025&type=j&order_date=2026-11-26&from=latest_judgements_order",
+      "published": "2026-11-26T00:00:00+05:30",
+      "first_seen": "2026-11-27T11:17:42.919Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "Court judgments are public records. Cite the Supreme Court and the diary number. robots.txt disallows only /wp-admin/.",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "sci-judgments:729c3a3a67ef",
+      "source": "sci-judgments",
+      "tier": 1,
+      "title": "UNION OF INDIA VS. J. SEKAR (C.A. No. 1548/2024)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=138502018&type=j&order_date=2026-11-26&from=latest_judgements_order",
+      "published": "2026-11-26T00:00:00+05:30",
+      "first_seen": "2026-11-26T11:23:02.440Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "Court judgments are public records. Cite the Supreme Court and the diary number. robots.txt disallows only /wp-admin/.",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "sci-judgments:faca46624a1c",
+      "source": "sci-judgments",
+      "tier": 1,
+      "title": "RAMSAKHI GUPTA VS. ICICI LOMBARD GENERAL INSURANCE CO. LTD. (C.A. No. 9051/2026)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=155442020&type=j&order_date=2026-11-26&from=latest_judgements_order",
+      "published": "2026-11-26T00:00:00+05:30",
+      "first_seen": "2026-11-26T11:23:02.440Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "Court judgments are public records. Cite the Supreme Court and the diary number. robots.txt disallows only /wp-admin/.",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "sci-judgments:e18dced51dcb",
+      "source": "sci-judgments",
+      "tier": 1,
+      "title": "3S AND OUR HEALTH SOCIETY VS. UNION OF INDIA (MA 1177/2025 in W.P.(C) No. 437/2024)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=359882025&type=j&order_date=2026-11-26&from=latest_judgements_order",
+      "published": "2026-11-26T00:00:00+05:30",
+      "first_seen": "2026-11-26T11:23:02.440Z",
+      "reuse": "allowed",
+      "rights": {
+        "terms": "Court judgments are public records. Cite the Supreme Court and the diary number. robots.txt disallows only /wp-admin/.",
+        "checked_on": "2026-10-16"
+      },
+      "topics": [],
+      "fact_text": null
+    },
+    {
+      "id": "prs-billtrack:23864648bc95",
+      "source": "prs-billtrack",
+      "tier": 2,
+      "title": "The Occupational Safety, Health and Working Conditions (Central) Rules, 2026",
+      "url": "https://prsindia.org/billtrack/the-occupational-safety-health-and-working-conditions-central-rules-2026",
+      "published": null,
+      "first_seen": "2026-10-28T08:55:28.870Z",
+      "reuse": "link-only",
+      "rights": null,
+      "topics": [
+        "polity-governance",
+        "science-health-biotech"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "prs-billtrack:08823e5d1d9e",
+      "source": "prs-billtrack",
+      "tier": 2,
+      "title": "The Social Security (Central) Rules, 2026",
+      "url": "https://prsindia.org/billtrack/the-social-security-central-rules-2026",
+      "published": null,
+      "first_seen": "2026-10-28T08:55:28.870Z",
+      "reuse": "link-only",
+      "rights": null,
+      "topics": [
+        "polity-governance"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "prs-billtrack:f9161ce03c43",
+      "source": "prs-billtrack",
+      "tier": 2,
+      "title": "Foreign Contribution (Regulation) Amendment Rules, 2026",
+      "url": "https://prsindia.org/billtrack/foreign-contribution-regulation-amendment-rules-2026",
+      "published": null,
+      "first_seen": "2026-10-16T23:57:59.341Z",
+      "reuse": "link-only",
+      "rights": null,
+      "topics": [
+        "polity-governance"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "prs-billtrack:5ecc1c1b61d4",
+      "source": "prs-billtrack",
+      "tier": 2,
+      "title": "The National Co-operative Development Corporation (Amendment) Bill, 2026",
+      "url": "https://prsindia.org/billtrack/the-national-co-operative-development-corporation-amendment-bill-2026",
+      "published": null,
+      "first_seen": "2026-10-16T23:57:59.341Z",
+      "reuse": "link-only",
+      "rights": null,
+      "topics": [
+        "polity-governance"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "prs-billtrack:00c516d86159",
+      "source": "prs-billtrack",
+      "tier": 2,
+      "title": "The Mines and Minerals (Development and Regulation) Amendment Bill, 2026",
+      "url": "https://prsindia.org/billtrack/the-mines-and-minerals-development-and-regulation-amendment-bill-2026",
+      "published": null,
+      "first_seen": "2026-10-16T23:57:59.341Z",
+      "reuse": "link-only",
+      "rights": null,
+      "topics": [
+        "polity-governance"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "prs-billtrack:36ea41573562",
+      "source": "prs-billtrack",
+      "tier": 2,
+      "title": "The Tribunals Reforms Bill, 2026",
+      "url": "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026",
+      "published": null,
+      "first_seen": "2026-10-16T23:57:59.341Z",
+      "reuse": "link-only",
+      "rights": null,
+      "topics": [
+        "polity-governance",
+        "polity-bodies"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "prs-billtrack:86e3e0080778",
+      "source": "prs-billtrack",
+      "tier": 2,
+      "title": "The Kerala (Alteration of Name) Bill, 2026",
+      "url": "https://prsindia.org/billtrack/the-kerala-alteration-of-name-bill-2026",
+      "published": null,
+      "first_seen": "2026-10-16T23:57:59.341Z",
+      "reuse": "link-only",
+      "rights": null,
+      "topics": [
+        "polity-governance"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "prs-billtrack:954a96cbae49",
+      "source": "prs-billtrack",
+      "tier": 2,
+      "title": "The Taxation and Other Laws (Amendment) Bill, 2026",
+      "url": "https://prsindia.org/billtrack/the-taxation-and-other-laws-amendment-bill-2026",
+      "published": null,
+      "first_seen": "2026-10-16T23:57:59.341Z",
+      "reuse": "link-only",
+      "rights": null,
+      "topics": [
+        "polity-governance",
+        "economy-macro"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "prs-billtrack:011162feb9e0",
+      "source": "prs-billtrack",
+      "tier": 2,
+      "title": "The Indian Statistical Institute Bill, 2026",
+      "url": "https://prsindia.org/billtrack/the-indian-statistical-institute-bill-2026",
+      "published": null,
+      "first_seen": "2026-10-16T23:57:59.341Z",
+      "reuse": "link-only",
+      "rights": null,
+      "topics": [
+        "polity-governance"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "prs-billtrack:ec6d61d71810",
+      "source": "prs-billtrack",
+      "tier": 2,
+      "title": "The Bankers’ Books Evidence Bill, 2026",
+      "url": "https://prsindia.org/billtrack/the-bankers%E2%80%99-books-evidence-bill-2026",
+      "published": null,
+      "first_seen": "2026-10-16T23:57:59.341Z",
+      "reuse": "link-only",
+      "rights": null,
+      "topics": [
+        "polity-governance",
+        "economy-banking-markets"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "prs-billtrack:177032706fa9",
+      "source": "prs-billtrack",
+      "tier": 2,
+      "title": "The Registration of Births and Deaths (Amendment) Bill, 2026",
+      "url": "https://prsindia.org/billtrack/the-registration-of-births-and-deaths-amendment-bill-2026",
+      "published": null,
+      "first_seen": "2026-10-16T23:57:59.341Z",
+      "reuse": "link-only",
+      "rights": null,
+      "topics": [
+        "polity-governance"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "prs-billtrack:6d87a74ac012",
+      "source": "prs-billtrack",
+      "tier": 2,
+      "title": "The Micro, Small and Medium Enterprises Development (Amendment) Bill, 2026",
+      "url": "https://prsindia.org/billtrack/the-micro-small-and-medium-enterprises-development-amendment-bill-2026",
+      "published": null,
+      "first_seen": "2026-10-16T23:57:59.341Z",
+      "reuse": "link-only",
+      "rights": null,
+      "topics": [
+        "polity-governance",
+        "economy-macro"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "prs-billtrack:90b94c8ef6ec",
+      "source": "prs-billtrack",
+      "tier": 2,
+      "title": "The Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026",
+      "url": "https://prsindia.org/billtrack/the-public-examinations-prevention-of-unfair-means-amendment-bill-2026",
+      "published": null,
+      "first_seen": "2026-10-16T23:57:59.341Z",
+      "reuse": "link-only",
+      "rights": null,
+      "topics": [
+        "polity-governance"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "prs-billtrack:b449267b0a86",
+      "source": "prs-billtrack",
+      "tier": 2,
+      "title": "The Prevention of Insults to National Honour (Amendment) Bill, 2026",
+      "url": "https://prsindia.org/billtrack/the-prevention-of-insults-to-national-honour-amendment-bill-2026",
+      "published": null,
+      "first_seen": "2026-10-16T23:57:59.341Z",
+      "reuse": "link-only",
+      "rights": null,
+      "topics": [
+        "polity-governance"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "prs-billtrack:3f20774bee2b",
+      "source": "prs-billtrack",
+      "tier": 2,
+      "title": "The Supreme Court (Number of Judges) Amendment Bill, 2026",
+      "url": "https://prsindia.org/billtrack/the-supreme-court-number-of-judges-amendment-bill-2026",
+      "published": null,
+      "first_seen": "2026-10-16T23:57:59.341Z",
+      "reuse": "link-only",
+      "rights": null,
+      "topics": [
+        "polity-governance"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "prs-billtrack:e01946db1103",
+      "source": "prs-billtrack",
+      "tier": 2,
+      "title": "The Income-tax (Amendment) Ordinance, 2026",
+      "url": "https://prsindia.org/billtrack/the-income-tax-amendment-ordinance-2026",
+      "published": null,
+      "first_seen": "2026-10-16T23:57:59.341Z",
+      "reuse": "link-only",
+      "rights": null,
+      "topics": [
+        "polity-governance",
+        "economy-macro"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "prs-billtrack:066ed8c87535",
+      "source": "prs-billtrack",
+      "tier": 2,
+      "title": "Industrial Relations (Central) Rules, 2026",
+      "url": "https://prsindia.org/billtrack/industrial-relations-central-rules-2026",
+      "published": null,
+      "first_seen": "2026-10-16T23:57:59.341Z",
+      "reuse": "link-only",
+      "rights": null,
+      "topics": [
+        "polity-governance"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "prs-billtrack:2f69100f879e",
+      "source": "prs-billtrack",
+      "tier": 2,
+      "title": "Code on Wages (Central) Rules, 2026",
+      "url": "https://prsindia.org/billtrack/code-on-wages-central-rules-2026",
+      "published": null,
+      "first_seen": "2026-10-16T23:57:59.341Z",
+      "reuse": "link-only",
+      "rights": null,
+      "topics": [
+        "polity-governance"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "prs-billtrack:402fa8c17591",
+      "source": "prs-billtrack",
+      "tier": 2,
+      "title": "The Supreme Court (Number of Judges) Amendment Ordinance, 2026",
+      "url": "https://prsindia.org/billtrack/supreme-court-number-of-judges-amendment-ordinance-2026",
+      "published": null,
+      "first_seen": "2026-10-16T23:57:59.341Z",
+      "reuse": "link-only",
+      "rights": null,
+      "topics": [
+        "polity-governance"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "prs-billtrack:2aecb36a8a4c",
+      "source": "prs-billtrack",
+      "tier": 2,
+      "title": "The Delimitation Bill, 2026",
+      "url": "https://prsindia.org/billtrack/the-delimitation-bill-2026",
+      "published": null,
+      "first_seen": "2026-10-16T23:57:59.341Z",
+      "reuse": "link-only",
+      "rights": null,
+      "topics": [
+        "polity-governance"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "prs-billtrack:688efa7b3313",
+      "source": "prs-billtrack",
+      "tier": 2,
+      "title": "The Union Territories Laws (Amendment) Bill, 2026",
+      "url": "https://prsindia.org/billtrack/the-union-territories-laws-amendment-bill-2026",
+      "published": null,
+      "first_seen": "2026-10-16T23:57:59.341Z",
+      "reuse": "link-only",
+      "rights": null,
+      "topics": [
+        "polity-governance"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "prs-billtrack:b9d62e6f20f7",
+      "source": "prs-billtrack",
+      "tier": 2,
+      "title": "The Constitution (131st Amendment) Bill, 2026 [Delimitation Bills of 2026]",
+      "url": "https://prsindia.org/billtrack/the-constitution-131st-amendment-bill-2026",
+      "published": null,
+      "first_seen": "2026-10-16T23:57:59.341Z",
+      "reuse": "link-only",
+      "rights": null,
+      "topics": [
+        "polity-constitution",
+        "polity-governance"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "prs-billtrack:e7d23a419092",
+      "source": "prs-billtrack",
+      "tier": 2,
+      "title": "The Andhra Pradesh Reorganisation (Amendment) Bill, 2026",
+      "url": "https://prsindia.org/billtrack/the-andhra-pradesh-reorganisation-amendment-bill-2026",
+      "published": null,
+      "first_seen": "2026-10-16T23:57:59.341Z",
+      "reuse": "link-only",
+      "rights": null,
+      "topics": [
+        "polity-governance"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "prs-billtrack:406d7e3d8809",
+      "source": "prs-billtrack",
+      "tier": 2,
+      "title": "The Jan Vishwas (Amendment of Provisions) Bill, 2026",
+      "url": "https://prsindia.org/billtrack/the-jan-vishwas-amendment-of-provisions-bill-2026",
+      "published": null,
+      "first_seen": "2026-10-16T23:57:59.341Z",
+      "reuse": "link-only",
+      "rights": null,
+      "topics": [
+        "polity-governance"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "prs-billtrack:b2fb3f436475",
+      "source": "prs-billtrack",
+      "tier": 2,
+      "title": "The Central Armed Police Forces (General Administration) Bill, 2026",
+      "url": "https://prsindia.org/billtrack/the-central-armed-police-forces-general-administration-bill-2026",
+      "published": null,
+      "first_seen": "2026-10-16T23:57:59.341Z",
+      "reuse": "link-only",
+      "rights": null,
+      "topics": [
+        "polity-governance",
+        "security-defence"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "prs-billtrack:0a275d8e2863",
+      "source": "prs-billtrack",
+      "tier": 2,
+      "title": "The Foreign Contribution (Regulation) Amendment Bill, 2026",
+      "url": "https://prsindia.org/billtrack/the-foreign-contribution-regulation-amendment-bill-2026",
+      "published": null,
+      "first_seen": "2026-10-16T23:57:59.341Z",
+      "reuse": "link-only",
+      "rights": null,
+      "topics": [
+        "polity-governance"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "prs-billtrack:322e4b792e58",
+      "source": "prs-billtrack",
+      "tier": 2,
+      "title": "The Corporate Laws (Amendment) Bill, 2026",
+      "url": "https://prsindia.org/billtrack/the-corporate-laws-amendment-bill-2026",
+      "published": null,
+      "first_seen": "2026-10-16T23:57:59.341Z",
+      "reuse": "link-only",
+      "rights": null,
+      "topics": [
+        "polity-governance"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "prs-billtrack:e9c471801b3e",
+      "source": "prs-billtrack",
+      "tier": 2,
+      "title": "The Transgender Persons (Protection of Rights) Amendment Bill, 2026",
+      "url": "https://prsindia.org/billtrack/the-transgender-persons-protection-of-rights-amendment-bill-2026",
+      "published": null,
+      "first_seen": "2026-10-16T23:57:59.341Z",
+      "reuse": "link-only",
+      "rights": null,
+      "topics": [
+        "polity-governance"
+      ],
+      "fact_text": null
+    },
+    {
+      "id": "prs-billtrack:e0b482ec3a18",
+      "source": "prs-billtrack",
+      "tier": 2,
+      "title": "The Industrial Relations Code (Amendment) Bill, 2026",
+      "url": "https://prsindia.org/billtrack/the-industrial-relations-code-amendment-bill-2026",
+      "published": null,
+      "first_seen": "2026-10-16T23:57:59.341Z",
+      "reuse": "link-only",
+      "rights": null,
+      "topics": [
+        "polity-governance"
+      ],
+      "fact_text": null
+    }
+  ]
+}
